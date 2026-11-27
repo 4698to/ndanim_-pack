@@ -361,6 +361,17 @@
           <hasHelp>true</hasHelp>
           <HelpUrl>https://sundaybox.cc/change_bone_chain</HelpUrl>
         </Person>
+        <Person>
+          <Name>RBF解算器</Name>
+          <StartupFolder>scripts\NDTools\Rig</StartupFolder>
+          <ExtensionType>.mse</ExtensionType>
+          <SubPath>球面坐标RBF插值器-Tools-v54.2.mse</SubPath>
+          <IsGrouping>false</IsGrouping>
+          <Children />
+          <RootType>MaxRoot</RootType>
+          <hasHelp>true</hasHelp>
+          <HelpUrl>https://sundaybox.cc/pages/20260508105811-3mz5hwb</HelpUrl>
+        </Person>
       </Children>
       <hasHelp>false</hasHelp>
     </Person>
