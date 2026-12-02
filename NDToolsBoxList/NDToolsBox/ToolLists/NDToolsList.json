@@ -502,6 +502,20 @@
           "message": "骨骼链编辑工具,从模型创建骨骼链",
           "hasHelp": true,
           "HelpUrl": "https://sundaybox.cc/change_bone_chain"
+        },
+        {
+          "Name": "RBF解算器",
+          "StartupFolder": "scripts\\NDTools\\Rig",
+          "ExtensionType": ".mse",
+          "SubPath": "球面坐标RBF插值器-Tools-v54.2.mse",
+          "IsGrouping": false,
+          "Children": [],
+          "Path": null,
+          "RootType": "MaxRoot",
+          "ext": null,
+          "message": null,
+          "hasHelp": true,
+          "HelpUrl": "https://sundaybox.cc/pages/20260508105811-3mz5hwb"
         }
       ],
       "Path": null,
