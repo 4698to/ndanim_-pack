@@ -1,0 +1,172 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Root>
+  <UI_arkit_expressions v="0.1">
+    <Pose ID="1" Name="eyeBlink_L" script="abs(AnimUI)*100.0" script_cap="abs(AnimUI)*100.0+cap">
+      <Variable Name="AnimUI" Target="$Control_lid_T_L_4.pos.controller.Z_Position.controller.Limited_Controller__Bezier_Float.controller" UINode="Control_lid_T_L_4" UINodeID="4" />
+    </Pose>
+    <Pose ID="2" Name="eyeLookDown_L" script="v = a_1+a_25&#xA;&#xA;if(v &lt; 0)then (abs(v)*100.0)else(0)" script_cap="v = a_1+a_25&#xA;&#xA;if(v &lt; 0)then (abs(v)*100.0+cap)else(0+cap)">
+      <Variable Name="A_25" Target="$Control_eye_25.pos.controller.Z_Position.controller.Limited_Controller__Bezier_Float.controller" UINode="Control_eye_25" UINodeID="25" />
+      <Variable Name="A_1" Target="$Control_eye_L_1.pos.controller.Z_Position.controller.Limited_Controller__Bezier_Float.controller" UINode="Control_eye_L_1" UINodeID="1" />
+    </Pose>
+    <Pose ID="3" Name="eyeLookIn_L" script="v= animui + animui_25 &#xA;if v &lt; 0 then (abs(v)*100.0)else(0)" script_cap="v= animui + animui_25 &#xA;if v &lt; 0 then (abs(v)*100.0+cap)else(0+cap)">
+      <Variable Name="AnimUI" Target="$Control_eye_L_1.pos.controller.X_Position.controller.Limited_Controller__Bezier_Float.controller" UINode="Control_eye_L_1" UINodeID="1" />
+      <Variable Name="AnimUI_25" Target="$Control_eye_25.pos.controller.X_Position.controller.Limited_Controller__Bezier_Float.controller" UINode="Control_eye_25" UINodeID="25" />
+    </Pose>
+    <Pose ID="4" Name="eyeLookOut_L" script="v = a_1 + a_25&#xA;&#xA;if v &gt; 0 then (v*100.0)else(0)" script_cap="v = a_1 + a_25&#xA;&#xA;if v &gt; 0 then (v*100.0+cap)else(0+cap)">
+      <Variable Name="A_1" Target="$Control_eye_L_1.pos.controller.X_Position.controller.Limited_Controller__Bezier_Float.controller" UINode="Control_eye_L_1" UINodeID="1" />
+      <Variable Name="A_25" Target="$Control_eye_25.pos.controller.X_Position.controller.Limited_Controller__Bezier_Float.controller" UINode="Control_eye_25" UINodeID="25" />
+    </Pose>
+    <Pose ID="5" Name="eyeLookUp_L" script="v = a_1 + a_25&#xA;&#xA;if v &gt; 0 then (v*100.0)else(0)" script_cap="v = a_1 + a_25&#xA;&#xA;if v &gt; 0 then (v*100.0+cap)else(0+cap)">
+      <Variable Name="A_1" Target="$Control_eye_L_1.pos.controller.Z_Position.controller.Limited_Controller__Bezier_Float.controller" UINode="Control_eye_L_1" UINodeID="1" />
+      <Variable Name="A_25" Target="$Control_eye_25.pos.controller.Z_Position.controller.Limited_Controller__Bezier_Float.controller" UINode="Control_eye_25" UINodeID="25" />
+    </Pose>
+    <Pose ID="6" Name="eyeSquint_L" script="&#xA;if animui &gt; 0 then (animui*100.0)else(0)" script_cap="&#xA;if animui &gt; 0 then (animui*100.0+cap)else(0+cap)">
+      <Variable Name="AnimUI" Target="$Control_lid_B_L_5.pos.controller.Z_Position.controller.Limited_Controller__Bezier_Float.controller" UINode="Control_lid_B_L_5" UINodeID="5" />
+    </Pose>
+    <Pose ID="7" Name="eyeWide_L" script="if A_5 &lt; 0 then (abs(A_5)*100.0)else(0)" script_cap="if A_5 &lt; 0 then (abs(A_5)*100.0+cap)else(0+cap)">
+      <Variable Name="A_5" Target="$Control_lid_B_L_5.pos.controller.Z_Position.controller.Limited_Controller__Bezier_Float.controller" UINode="Control_lid_B_L_5" UINodeID="5" />
+    </Pose>
+    <Pose ID="8" Name="eyeBlink_R" script="&#xA;if a_24 &lt; 0 then (abs(a_24)*100.0)else(0)" script_cap="&#xA;if a_24 &lt; 0 then (abs(a_24)*100.0+cap)else(0+cap)">
+      <Variable Name="A_24" Target="$Control_lid_T_R_24.pos.controller.Z_Position.controller.Limited_Controller__Bezier_Float.controller" UINode="Control_lid_T_R_24" UINodeID="24" />
+    </Pose>
+    <Pose ID="9" Name="eyeLookDown_R" script="v = a_2+a_25&#xA;if v &lt; 0 then (abs(v)*100.0)else(0)" script_cap="v = a_2+a_25&#xA;if v &lt; 0 then (abs(v)*100.0+cap)else(0+cap)">
+      <Variable Name="A_25" Target="$Control_eye_25.pos.controller.Z_Position.controller.Limited_Controller__Bezier_Float.controller" UINode="Control_eye_25" UINodeID="25" />
+      <Variable Name="A_2" Target="$Control_eye_R_2.pos.controller.Z_Position.controller.Limited_Controller__Bezier_Float.controller" UINode="Control_eye_R_2" UINodeID="2" />
+    </Pose>
+    <Pose ID="10" Name="eyeLookIn_R" script="v= a_2 +a_25&#xA;if v &gt; 0 then (v*100.0)else(0)" script_cap="v= a_2 +a_25&#xA;if v &gt; 0 then (v*100.0+cap)else(0+cap)">
+      <Variable Name="A_2" Target="$Control_eye_R_2.pos.controller.X_Position.controller.Limited_Controller__Bezier_Float.controller" UINode="Control_eye_R_2" UINodeID="2" />
+      <Variable Name="A_25" Target="$Control_eye_25.pos.controller.X_Position.controller.Limited_Controller__Bezier_Float.controller" UINode="Control_eye_25" UINodeID="25" />
+    </Pose>
+    <Pose ID="11" Name="eyeLookOut_R" script="v = a_2 + a_25&#xA;if v &lt; 0 then (abs(v)*100.0)else(0)" script_cap="v = a_2 + a_25&#xA;if v &lt; 0 then (abs(v)*100.0+cap)else(0+cap)">
+      <Variable Name="A_2" Target="$Control_eye_R_2.pos.controller.X_Position.controller.Limited_Controller__Bezier_Float.controller" UINode="Control_eye_R_2" UINodeID="2" />
+      <Variable Name="A_25" Target="$Control_eye_25.pos.controller.X_Position.controller.Limited_Controller__Bezier_Float.controller" UINode="Control_eye_25" UINodeID="25" />
+    </Pose>
+    <Pose ID="12" Name="eyeLookUp_R" script="v = a_2 + a_25&#xA;if v &gt; 0 then (v*100.0)else(0)" script_cap="v = a_2 + a_25&#xA;if v &gt; 0 then (v*100.0+cap)else(0+cap)">
+      <Variable Name="A_2" Target="$Control_eye_R_2.pos.controller.Z_Position.controller.Limited_Controller__Bezier_Float.controller" UINode="Control_eye_R_2" UINodeID="2" />
+      <Variable Name="A_25" Target="$Control_eye_25.pos.controller.Z_Position.controller.Limited_Controller__Bezier_Float.controller" UINode="Control_eye_25" UINodeID="25" />
+    </Pose>
+    <Pose ID="13" Name="eyeSquint_R" script="if A_20 &gt; 0 then (A_20*100.0)else(0)" script_cap="if A_20 &gt; 0 then(A_20*100.0+cap)else(0+cap)">
+      <Variable Name="A_20" Target="$Control_Rig_B_R_20.pos.controller.Z_Position.controller.Limited_Controller__Bezier_Float.controller" UINode="Control_Rig_B_R_20" UINodeID="20" />
+    </Pose>
+    <Pose ID="14" Name="eyeWide_R" script="if A_20 &lt; 0 then (abs(A_20)*100.0)else(0)" script_cap="if A_20 &lt; 0 then (abs(A_20)*100.0+cap)else(0+cap)">
+      <Variable Name="A_20" Target="$Control_Rig_B_R_20.pos.controller.Z_Position.controller.Limited_Controller__Bezier_Float.controller" UINode="Control_Rig_B_R_20" UINodeID="20" />
+    </Pose>
+    <Pose ID="15" Name="jawForward" script="if A_3 &lt; 0 then (abs(A_3)*100.0)else(0)" script_cap="if A_3 &lt; 0 then (abs(A_3)*100.0+cap)else(0+cap)">
+      <Variable Name="A_3" Target="$Control_jaw_3.pos.controller.Y_Position.controller.Limited_Controller__Bezier_Float.controller" UINode="Control_jaw_3" UINodeID="3" />
+    </Pose>
+    <Pose ID="16" Name="jawLeft" script="if A_3 &gt; 0 then (A_3*100.0)else(0)" script_cap="if A_3 &gt; 0 then (A_3*100.0+cap)else(0+cap)">
+      <Variable Name="A_3" Target="$Control_jaw_3.pos.controller.X_Position.controller.Limited_Controller__Bezier_Float.controller" UINode="Control_jaw_3" UINodeID="3" />
+    </Pose>
+    <Pose ID="17" Name="jawRight" script="if A_3 &lt; 0 then (abs(A_3)*100.0)else(0)" script_cap="if A_3 &lt; 0 then (abs(A_3)*100.0+cap)else(0+cap)">
+      <Variable Name="A_3" Target="$Control_jaw_3.pos.controller.X_Position.controller.Limited_Controller__Bezier_Float.controller" UINode="Control_jaw_3" UINodeID="3" />
+    </Pose>
+    <Pose ID="18" Name="jawOpen" script="if A_3 &lt; 0 then (abs(A_3)*100.0)else(- A_3*100.0)" script_cap="if A_3 &lt; 0 then (abs(A_3)*100.0+cap)else(- A_3*100.0+cap)">
+      <Variable Name="A_3" Target="$Control_jaw_3.pos.controller.Z_Position.controller.Limited_Controller__Bezier_Float.controller" UINode="Control_jaw_3" UINodeID="3" />
+    </Pose>
+    <Pose ID="19" Name="mouthClose" script="A_28*100.0&#xA;--if (A_28 &gt; 0 )then (A_28*100.0)else(0)" script_cap="A_28*100.0&#xA;--if (A_28 &gt; 0 )then (A_28*100.0+cap)else(0+cap)">
+      <Variable Name="A_28" Target="$Control_mouth_28.pos.controller.Z_Position.controller.Limited_Controller__Bezier_Float.controller" UINode="Control_mouth_28" UINodeID="28" />
+    </Pose>
+    <Pose ID="20" Name="mouthFunnel" script="(A_29)*100.0" script_cap="(A_29)*100.0+cap">
+      <Variable Name="A_29" Target="$Control_mouth_29.pos.controller.X_Position.controller.Limited_Controller__Bezier_Float.controller" UINode="Control_mouth_29" UINodeID="29" />
+    </Pose>
+    <Pose ID="21" Name="mouthPucker" script="A_30*100.0" script_cap="A_30*100.0+cap">
+      <Variable Name="A_30" Target="$Control_mouth_30.pos.controller.X_Position.controller.Limited_Controller__Bezier_Float.controller" UINode="Control_mouth_30" UINodeID="30" />
+    </Pose>
+    <Pose ID="22" Name="mouthRight" script="if A_28 &lt; 0 then (abs(A_28)*100.0)else(0)" script_cap="if A_28 &lt; 0 then (abs(A_28)*100.0+cap)else(0+cap)">
+      <Variable Name="A_28" Target="$Control_mouth_28.pos.controller.X_Position.controller.Limited_Controller__Bezier_Float.controller" UINode="Control_mouth_28" UINodeID="28" />
+    </Pose>
+    <Pose ID="23" Name="mouthLeft" script="if A_28 &gt; 0 then (abs(A_28)*100.0)else(0)" script_cap="if A_28 &gt; 0 then (abs(A_28)*100.0+cap)else(0+cap)">
+      <Variable Name="A_28" Target="$Control_mouth_28.pos.controller.X_Position.controller.Limited_Controller__Bezier_Float.controller" UINode="Control_mouth_28" UINodeID="28" />
+    </Pose>
+    <Pose ID="24" Name="mouthSmile_L" script="if A_11 &gt; 0 then (A_11*100.0)else(0)" script_cap="if A_11 &gt; 0 then (A_11*100.0+cap)else(0+cap)">
+      <Variable Name="A_11" Target="$Control_lips_L_11.pos.controller.Z_Position.controller.Limited_Controller__Bezier_Float.controller" UINode="Control_lips_L_11" UINodeID="11" />
+    </Pose>
+    <Pose ID="25" Name="mouthSmile_R" script="if A_18 &gt; 0 then (abs(A_18)*100.0)else(0)" script_cap="if A_18 &gt; 0 then (abs(A_18)*100.0+cap)else(0+cap)">
+      <Variable Name="A_18" Target="$Control_lips_R_18.pos.controller.Z_Position.controller.Limited_Controller__Bezier_Float.controller" UINode="Control_lips_R_18" UINodeID="18" />
+    </Pose>
+    <Pose ID="26" Name="mouthFrown_R" script="if A_18 &lt; 0 then (abs(A_18)*100.0)else(0)" script_cap="if A_18 &lt; 0 then (abs(A_18)*100.0+cap)else(0+cap)">
+      <Variable Name="A_18" Target="$Control_lips_R_18.pos.controller.Z_Position.controller.Limited_Controller__Bezier_Float.controller" UINode="Control_lips_R_18" UINodeID="18" />
+    </Pose>
+    <Pose ID="27" Name="mouthFrown_L" script="if A_11 &lt; 0 then (abs(A_11)*100.0)else(0)" script_cap="if A_11 &lt; 0 then (abs(A_11)*100.0+cap)else(0+cap)">
+      <Variable Name="A_11" Target="$Control_lips_L_11.pos.controller.Z_Position.controller.Limited_Controller__Bezier_Float.controller" UINode="Control_lips_L_11" UINodeID="11" />
+    </Pose>
+    <Pose ID="28" Name="mouthDimple_L" script="if A_11 &gt; 0 then (abs(A_11)*100.0)else(0)" script_cap="if A_11 &gt; 0 then (abs(A_11)*100.0+cap)else(0+cap)">
+      <Variable Name="A_11" Target="$Control_lips_L_11.pos.controller.X_Position.controller.Limited_Controller__Bezier_Float.controller" UINode="Control_lips_L_11" UINodeID="11" />
+    </Pose>
+    <Pose ID="29" Name="mouthDimple_R" script="if A_18 &lt; 0 then (abs(A_18)*100.0)else(0)" script_cap="if A_18 &lt; 0 then (abs(A_18)*100.0+cap)else(0+cap)">
+      <Variable Name="A_18" Target="$Control_lips_R_18.pos.controller.X_Position.controller.Limited_Controller__Bezier_Float.controller" UINode="Control_lips_R_18" UINodeID="18" />
+    </Pose>
+    <Pose ID="30" Name="mouthStretch_L" script="if A_11 &lt; 0 then (A_11*100.0)else(0)" script_cap="if A_11 &lt; 0 then (A_11*100.0+cap)else(0+cap)">
+      <Variable Name="A_11" Target="$Control_lips_L_11.pos.controller.X_Position.controller.Limited_Controller__Bezier_Float.controller" UINode="Control_lips_L_11" UINodeID="11" />
+    </Pose>
+    <Pose ID="31" Name="mouthStretch_R" script="if A_18 &gt; 0 then ((-A_18)*100.0)else(0)" script_cap="if A_18 &gt; 0 then ((-A_18)*100.0+cap)else(0+cap)">
+      <Variable Name="A_18" Target="$Control_lips_R_18.pos.controller.X_Position.controller.Limited_Controller__Bezier_Float.controller" UINode="Control_lips_R_18" UINodeID="18" />
+    </Pose>
+    <Pose ID="32" Name="mouthRollLower" script="A_14*(- 2.22)" script_cap="A_14*(- 2.22)+cap">
+      <Variable Name="A_14" Target="$Control_lips_C_14.rotation.controller.X_Rotation.controller" UINode="Control_lips_C_14" UINodeID="14" />
+    </Pose>
+    <Pose ID="33" Name="mouthRollUpper" script="A_13*2.20" script_cap="A_13*2.20+cap">
+      <Variable Name="A_13" Target="$Control_lips_C_13.rotation.controller.X_Rotation.controller" UINode="Control_lips_C_13" UINodeID="13" />
+    </Pose>
+    <Pose ID="34" Name="mouthShrugLower" script="A_14*100.0" script_cap="A_14*100.0+cap">
+      <Variable Name="A_14" Target="$Control_lips_C_14.pos.controller.Z_Position.controller.Limited_Controller__Bezier_Float.controller" UINode="Control_lips_C_14" UINodeID="14" />
+    </Pose>
+    <Pose ID="35" Name="mouthShrugUpper" script="A_13*100.0" script_cap="A_13*100.0+cap">
+      <Variable Name="A_13" Target="$Control_lips_C_13.pos.controller.Z_Position.controller.Limited_Controller__Bezier_Float.controller" UINode="Control_lips_C_13" UINodeID="13" />
+    </Pose>
+    <Pose ID="36" Name="mouthPress_L" script="abs(A_31)*100.0" script_cap="abs(A_31)*100.0+cap">
+      <Variable Name="A_31" Target="$Control_mouth_31.pos.controller.X_Position.controller.Limited_Controller__Bezier_Float.controller" UINode="Control_mouth_31" UINodeID="31" />
+    </Pose>
+    <Pose ID="37" Name="mouthPress_R" script="abs(A_32)*100.0" script_cap="abs(A_32)*100.0+cap">
+      <Variable Name="A_32" Target="$Control_mouth_32.pos.controller.X_Position.controller.Limited_Controller__Bezier_Float.controller" UINode="Control_mouth_32" UINodeID="32" />
+    </Pose>
+    <Pose ID="38" Name="mouthLowerDown_L" script="if A_16 &lt; 0 then (abs(A_16)*100.0)else(0)" script_cap="if A_16 &lt; 0 then (abs(A_16)*100.0+cap)else(0+cap)">
+      <Variable Name="A_16" Target="$Control_lips_L_16.pos.controller.Z_Position.controller.Limited_Controller__Bezier_Float.controller" UINode="Control_lips_L_16" UINodeID="16" />
+    </Pose>
+    <Pose ID="39" Name="mouthLowerDown_R" script="if A_17 &lt; 0 then (abs(A_17)*100.0)else(0)" script_cap="if A_17 &lt; 0 then (abs(A_17)*100.0+cap)else(0+cap)">
+      <Variable Name="A_17" Target="$Control_lips_R_17.pos.controller.Z_Position.controller.Limited_Controller__Bezier_Float.controller" UINode="Control_lips_R_17" UINodeID="17" />
+    </Pose>
+    <Pose ID="40" Name="mouthUpperUp_L" script="if A_15 &gt; 0 then (A_15*100.0)else(0)" script_cap="if A_15 &gt; 0 then (A_15*100.0+cap)else(0+cap)">
+      <Variable Name="A_15" Target="$Control_lips_L_15.pos.controller.Z_Position.controller.Limited_Controller__Bezier_Float.controller" UINode="Control_lips_L_15" UINodeID="15" />
+    </Pose>
+    <Pose ID="41" Name="mouthUpperUp_R" script="if A_12 &gt; 0 then (A_12*100.0)else(0)" script_cap="if A_12 &gt; 0 then (A_12*100.0+cap)else(0+cap)">
+      <Variable Name="A_12" Target="$Control_lips_R_12.pos.controller.Z_Position.controller.Limited_Controller__Bezier_Float.controller" UINode="Control_lips_R_12" UINodeID="12" />
+    </Pose>
+    <Pose ID="42" Name="browDown_L" script="if A_7 &lt; 0 then (abs(A_7)*100.0)else(-A_7*100.0)" script_cap="if A_7 &lt; 0 then (abs(A_7)*100.0+cap)else(-A_7*100.0+cap)">
+      <Variable Name="A_7" Target="$Control_brow_L_7.pos.controller.Z_Position.controller.Limited_Controller__Bezier_Float.controller" UINode="Control_brow_L_7" UINodeID="7" />
+    </Pose>
+    <Pose ID="43" Name="browDown_R" script="if A_21 &lt; 0 then (abs(A_21)*100.0)else(-A_21*100.0)" script_cap="if A_21 &lt; 0 then (abs(A_21)*100.0+cap)else(-A_21*100.0+cap)">
+      <Variable Name="A_21" Target="$Control_brow_R_21.pos.controller.Z_Position.controller.Limited_Controller__Bezier_Float.controller" UINode="Control_brow_R_21" UINodeID="21" />
+    </Pose>
+    <Pose ID="44" Name="browInnerUp" script="A_6*100.0" script_cap="A_6*100.0+cap">
+      <Variable Name="A_6" Target="$Control_brow_C_6.pos.controller.Z_Position.controller.Limited_Controller__Bezier_Float.controller" UINode="Control_brow_C_6" UINodeID="6" />
+    </Pose>
+    <Pose ID="45" Name="browOuterUp_L" script="A_9*100.0" script_cap="A_9*100.0+cap">
+      <Variable Name="A_9" Target="$Control_brow_L_9.pos.controller.Z_Position.controller.Limited_Controller__Bezier_Float.controller" UINode="Control_brow_L_9" UINodeID="9" />
+    </Pose>
+    <Pose ID="46" Name="browOuterUp_R" script="A_23*100.0" script_cap="A_23*100.0+cap">
+      <Variable Name="A_23" Target="$Control_brow_R_23.pos.controller.Z_Position.controller.Limited_Controller__Bezier_Float.controller" UINode="Control_brow_R_23" UINodeID="23" />
+    </Pose>
+    <Pose ID="47" Name="cheekPuff" script="A_33*100.0" script_cap="A_33*100.0+cap">
+      <Variable Name="A_33" Target="$Control_mouth_33.pos.controller.X_Position.controller.Limited_Controller__Bezier_Float.controller" UINode="Control_mouth_33" UINodeID="33" />
+    </Pose>
+    <Pose ID="48" Name="cheekSquint_L" script="if A_5 &lt; 0 then (abs(A_5)*100.0)else(0)" script_cap="if A_5 &lt; 0 then (abs(A_5)*100.0+cap)else(0+cap)">
+      <Variable Name="A_5" Target="$Control_lid_B_L_5.pos.controller.X_Position.controller.Limited_Controller__Bezier_Float.controller" UINode="Control_lid_B_L_5" UINodeID="5" />
+    </Pose>
+    <Pose ID="49" Name="cheekSquint_R" script="if A_20 &lt; 0 then (abs(A_20)*100.0)else(0)" script_cap="if A_20 &lt; 0 then (abs(A_20)*100.0+cap)else(0+cap)">
+      <Variable Name="A_20" Target="$Control_Rig_B_R_20.pos.controller.X_Position.controller.Limited_Controller__Bezier_Float.controller" UINode="Control_Rig_B_R_20" UINodeID="20" />
+    </Pose>
+    <Pose ID="50" Name="noseSneer_L" script="if A_10 &lt; 0 then (abs(A_10)*100.0)else(0)" script_cap="if A_10 &lt; 0 then (abs(A_10)*100.0+cap)else(0+cap)">
+      <Variable Name="A_10" Target="$Control_nose_L_10.pos.controller.Z_Position.controller.Limited_Controller__Bezier_Float.controller" UINode="Control_nose_L_10" UINodeID="10" />
+    </Pose>
+    <Pose ID="51" Name="noseSneer_R" script="if A_19 &lt; 0 then (abs(A_19)*100.0)else(0)" script_cap="if A_19 &lt; 0 then (abs(A_19)*100.0+cap)else(0+cap)">
+      <Variable Name="A_19" Target="$Control_nose_R_19.pos.controller.Z_Position.controller.Limited_Controller__Bezier_Float.controller" UINode="Control_nose_R_19" UINodeID="19" />
+    </Pose>
+    <Pose ID="53" Name="browCenterUp_L" script="A_8*100.0" script_cap="A_8*100.0+cap">
+      <Variable Name="A_8" Target="$Control_brow_L_8.pos.controller.Z_Position.controller.Limited_Controller__Bezier_Float.controller" UINode="Control_brow_L_8" UINodeID="8" />
+    </Pose>
+    <Pose ID="54" Name="browCenterUp_R" script="A_22*100.0" script_cap="A_22*100.0+cap">
+      <Variable Name="A_22" Target="$Control_brow_R_22.pos.controller.Z_Position.controller.Limited_Controller__Bezier_Float.controller" UINode="Control_brow_R_22" UINodeID="22" />
+    </Pose>
+  </UI_arkit_expressions>
+</Root>

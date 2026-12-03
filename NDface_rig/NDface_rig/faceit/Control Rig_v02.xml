@@ -1,0 +1,230 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Root>
+  <UI_arkit_expressions v="0.2">
+    <Pose ID="1" Name="eyeBlink_L" script="v = abs(A)*100.0;&#xD;&#xA;v " script_cap="v = abs(A)*100.0;&#xD;&#xA;v + cap">
+      <Variable Name="A" Target="$ctrlEye_LSh.baseObject.Custom_Attributes.Blink.controller" />
+      
+    </Pose>
+    <Pose ID="2" Name="eyeLookDown_L" script="v = amax #(0, (amin #(-A_25, 1.0)));&#xD;&#xA;if v &lt; 0 do v = 0 ;&#xD;&#xA;v*100.0" script_cap="v = amax #(0, (amin #(-A_25, 1.0)));&#xD;&#xA;if v &lt; 0 do v = 0 ;&#xD;&#xA;v*100.0+cap">
+      <Variable Name="A_25" Target="$ctrlEye_LSh.pos.controller.Y_Position.controller.Limited_Controller__Bezier_Float.controller" />
+      
+      
+    </Pose>
+    <Pose ID="3" Name="eyeLookIn_L" script="v = amax #(0, (amin #(-A, 1.0)));&#xD;&#xA;if v &lt; 0 do v = 0 ;&#xD;&#xA;v*100.0" script_cap="v = amax #(0, (amin #(-A, 1.0)));&#xD;&#xA;if v &lt; 0 do v = 0 ;&#xD;&#xA;v*100.0+cap">
+      <Variable Name="A" Target="$ctrlEye_LSh.pos.controller.X_Position.controller.Limited_Controller__Bezier_Float.controller" />
+      
+     
+    </Pose>
+    <Pose ID="4" Name="eyeLookOut_L" script="v = amax #(0, (amin #(A_25, 1.0)));&#xD;&#xA;if v &lt; 0 do v = 0 ;&#xD;&#xA;v*100.0" script_cap="v = amax #(0, (amin #(A_25, 1.0)));&#xD;&#xA;if v &lt; 0 do v = 0 ;&#xD;&#xA;v*100.0+cap">
+     
+      <Variable Name="A_25" Target="$ctrlEye_LSh.pos.controller.X_Position.controller.Limited_Controller__Bezier_Float.controller" />
+     
+    </Pose>
+    <Pose ID="5" Name="eyeLookUp_L" script="v = amax #(0, (amin #(A_1, 1.0)));&#xD;&#xA;if v &lt; 0 do v = 0 ;&#xD;&#xA;v*100.0" script_cap="v = amax #(0, (amin #(A_1, 1.0)));&#xD;&#xA;if v &lt; 0 do v = 0 ;&#xD;&#xA;v*100.0+cap">
+     
+      <Variable Name="A_1" Target="$ctrlEye_LSh.pos.controller.Y_Position.controller.Limited_Controller__Bezier_Float.controller" />
+      
+    </Pose>
+    <Pose ID="6" Name="eyeSquint_L" script="v = A*100.0&#xD;&#xA;v" script_cap="v = A*100.0&#xD;&#xA;v+cap">
+      <Variable Name="A" Target="$ctrlEye_LSh.baseObject.Custom_Attributes.cheekSquint.controller" />
+      
+    </Pose>
+    <Pose ID="7" Name="eyeWide_L" script="v = A_5*100.0&#xD;&#xA;v" script_cap="v = A_5*100.0&#xD;&#xA;v+cap">
+      <Variable Name="A_5" Target="$ctrlEye_LSh.baseObject.Custom_Attributes.eyeWide.controller" />
+      
+    </Pose>
+    <Pose ID="8" Name="eyeBlink_R" script="v = A_24 * 100.0 ;v" script_cap="v = A_24 * 100.0 ;v=cap">
+      <Variable Name="A_24" Target="$ctrlEye_RSh.Blink.controller" />
+      
+    </Pose>
+    <Pose ID="9" Name="eyeLookDown_R" script="v = amax #(0, (amin #(-A_2, 1.0)));&#xD;&#xA;if v &lt; 0 do v = 0 ;&#xD;&#xA;v*100.0" script_cap="v = amax #(0, (amin #(-A_2, 1.0)));&#xD;&#xA;if v &lt; 0 do v = 0 ;&#xD;&#xA;v*100.0+cap">
+      
+      <Variable Name="A_2" Target="$ctrlEye_RSh.pos.controller.Y_Position.controller.Limited_Controller__Bezier_Float.controller" />
+      
+    </Pose>
+    <Pose ID="10" Name="eyeLookIn_R" script="v = amax #(0, (amin #(A_25, 1.0)));&#xD;&#xA;if v &lt; 0 do v = 0 ;&#xD;&#xA;v*100.0" script_cap="v = amax #(0, (amin #(A_25, 1.0)));&#xD;&#xA;if v &lt; 0 do v = 0 ;&#xD;&#xA;v*100.0+cap">
+     
+      <Variable Name="A_25" Target="$ctrlEye_RSh.pos.controller.X_Position.controller.Limited_Controller__Bezier_Float.controller" />
+      
+    </Pose>
+    <Pose ID="11" Name="eyeLookOut_R" script="v = amax #(0, (amin #(-A_25, 1.0)));&#xD;&#xA;if v &lt; 0 do v = 0 ;&#xD;&#xA;v*100.0" script_cap="v = amax #(0, (amin #(-A_25, 1.0)));&#xD;&#xA;if v &lt; 0 do v = 0 ;&#xD;&#xA;v*100.0+cap">
+      
+      <Variable Name="A_25" Target="$ctrlEye_RSh.pos.controller.X_Position.controller.Limited_Controller__Bezier_Float.controller" />
+     
+    </Pose>
+    <Pose ID="12" Name="eyeLookUp_R" script="v = amax #(0, (amin #(A_25, 1.0)));&#xD;&#xA;if v &lt; 0 do v = 0 ;&#xD;&#xA;v*100.0" script_cap="v = amax #(0, (amin #(A_25, 1.0)));&#xD;&#xA;if v &lt; 0 do v = 0 ;&#xD;&#xA;v*100.0+cap">
+      
+      <Variable Name="A_25" Target="$ctrlEye_RSh.pos.controller.Y_Position.controller.Limited_Controller__Bezier_Float.controller" />
+      
+    </Pose>
+    <Pose ID="13" Name="eyeSquint_R" script="v = A_20*100.0 ;v" script_cap="v = A_20*100.0 ;v +cap">
+      <Variable Name="A_20" Target="$ctrlEye_RSh.baseObject.Custom_Attributes.cheekSquint.controller" />
+      
+    </Pose>
+    <Pose ID="14" Name="eyeWide_R" script="v = A_20*100.0&#xD;&#xA;v" script_cap="v = A_20*100.0&#xD;&#xA;v+cap">
+      <Variable Name="A_20" Target="$ctrlEye_RSh.baseObject.Custom_Attributes.eyeWide.controller" />
+      
+    </Pose>
+    <Pose ID="15" Name="jawForward" script="v = A_3*100.0&#xD;&#xA;v" script_cap="v = A_3*100.0&#xD;&#xA;v + cap">
+      <Variable Name="A_3" Target="$ctrlMouth_MSh.baseObject.Custom_Attributes.jawForward.controller" />
+      
+    </Pose>
+    <Pose ID="16" Name="jawLeft" script="v = amax #(0, (amin #(A_3, 1)));&#xD;&#xA;v*100.0" script_cap="v = amax #(0, (amin #(A_3, 1)));&#xD;&#xA;v*100.0+cap">
+      <Variable Name="A_3" Target="$ctrlMouth_MSh.pos.controller.X_Position.controller.Limited_Controller__Bezier_Float.controller" />
+      
+    </Pose>
+    <Pose ID="17" Name="jawRight" script="v = amax #(0, (amin #(-A_3, 1)));&#xD;&#xA;if v &lt; 0 do v = 0;&#xD;&#xA;v*100.0" script_cap="v = amax #(0, (amin #(-A_3, 1)));&#xD;&#xA;if v &lt; 0 do v = 0;&#xD;&#xA;v*100.0+cap">
+      <Variable Name="A_3" Target="$ctrlMouth_MSh.pos.controller.X_Position.controller.Limited_Controller__Bezier_Float.controller" />
+     
+    </Pose>
+    <Pose ID="18" Name="jawOpen" script="&#xD;&#xA;v = amax #(0, (amin #(-A_3, 1.0)));&#xD;&#xA;if v &lt; 0 do v = 0 ;&#xD;&#xA;v*100.0" script_cap="&#xD;&#xA;v = amax #(0, (amin #(-A_3, 1.0)));&#xD;&#xA;if v &lt; 0 do v = 0 ;&#xD;&#xA;v*100.0+cap">
+      <Variable Name="A_3" Target="$ctrlMouth_MSh.pos.controller.Y_Position.controller.Limited_Controller__Bezier_Float.controller" />
+     
+    </Pose>
+    <Pose ID="19" Name="mouthClose" script="A_28*100.0" script_cap="A_28*100.0+cap">
+      <Variable Name="A_28" Target="$ctrlMouth_MSh.baseObject.Custom_Attributes.mouthClose.controller" />
+      
+    </Pose>
+    <Pose ID="20" Name="mouthFunnel" script="(A_29)*100.0" script_cap="(A_29)*100.0+cap">
+      <Variable Name="A_29" Target="$ctrlMouthFunnel.pos.controller.Y_Position.controller.Limited_Controller__Bezier_Float.controller" />
+      
+    </Pose>
+    <Pose ID="21" Name="mouthPucker" script="A_30*100.0" script_cap="A_30*100.0+cap">
+      <Variable Name="A_30" Target="$ctrlMouthPucker.pos.controller.Y_Position.controller.Limited_Controller__Bezier_Float.controller" />
+     
+    </Pose>
+    <Pose ID="22" Name="mouthRight" script="&#xD;&#xA;v = amax #(0, (amin #(-A_28, 1.0)));&#xD;&#xA;if v &lt; 0 do v = 0 ;&#xD;&#xA;v*100.0" script_cap="&#xD;&#xA;v = amax #(0, (amin #(-A_28, 1.0)));&#xD;&#xA;if v &lt; 0 do v = 0 ;&#xD;&#xA;v*100.0+cap">
+      <Variable Name="A_28" Target="$ctrlMouthRL.pos.controller.X_Position.controller.Limited_Controller__Bezier_Float.controller" />
+     
+    </Pose>
+    <Pose ID="23" Name="mouthLeft" script="&#xD;&#xA;v = amax #(0, (amin #(A_28, 1.0)));&#xD;&#xA;if v &lt; 0 do v = 0 ;&#xD;&#xA;v*100.0" script_cap="&#xD;&#xA;v = amax #(0, (amin #(A_28, 1.0)));&#xD;&#xA;if v &lt; 0 do v = 0 ;&#xD;&#xA;v*100.0+cap">
+      <Variable Name="A_28" Target="$ctrlMouthRL.pos.controller.X_Position.controller.Limited_Controller__Bezier_Float.controller" />
+      
+    </Pose>
+    <Pose ID="24" Name="mouthSmile_L" script="v = amax #(0, (amin #(A_11, 1.0)));&#xD;&#xA;v0= amax #(0, (amin #((A_12+1.0), 1.0)));&#xD;&#xA;if v &lt; 0 do v = 0;&#xD;&#xA;if v0 &lt; 0 do v0 = 0;&#xD;&#xA;v*v0*100.0" script_cap="v = amax #(0, (amin #(A_11, 1.0)));&#xD;&#xA;v0= amax #(0, (amin #((A_12+1.0), 1.0)));&#xD;&#xA;if v &lt; 0 do v = 0;&#xD;&#xA;if v0 &lt; 0 do v0 = 0;&#xD;&#xA;v*v0*100.0+cap">
+      <Variable Name="A_11" Target="$ctrlMouthSmilStretch.pos.controller.Y_Position.controller.Limited_Controller__Bezier_Float.controller" />
+      
+      <Variable Name="A_12" Target="$ctrlMouthSmilStretch.pos.controller.X_Position.controller.Limited_Controller__Bezier_Float.controller" />
+    </Pose>
+    <Pose ID="25" Name="mouthSmile_R" script="v = amax #(0, (amin #(A_18, 1.0)));&#xD;&#xA;v0= amax #(0, (amin #((-A_19+1.0), 1.0)));&#xD;&#xA;if v &lt; 0 do v = 0;&#xD;&#xA;if v0 &lt; 0 do v0 = 0;&#xD;&#xA;v*v0*100.0" script_cap="v = amax #(0, (amin #(A_18, 1.0)));&#xD;&#xA;v0= amax #(0, (amin #((-A_19+1.0), 1.0)));&#xD;&#xA;if v &lt; 0 do v = 0;&#xD;&#xA;if v0 &lt; 0 do v0 = 0;&#xD;&#xA;v*v0*100.0+cap">
+      <Variable Name="A_18" Target="$ctrlMouthSmilStretch.pos.controller.Y_Position.controller.Limited_Controller__Bezier_Float.controller" />
+     
+      <Variable Name="A_19" Target="$ctrlMouthSmilStretch.pos.controller.X_Position.controller.Limited_Controller__Bezier_Float.controller" />
+    </Pose>
+    <Pose ID="26" Name="mouthFrown_R" script="v = amax #(0, (amin #(-A_18, 1.0)));&#xD;&#xA;v0= amax #(0, (amin #((-A_19+1.0), 1.0)));&#xD;&#xA;if v &lt; 0 do v = 0;&#xD;&#xA;if v0 &lt; 0 do v0 = 0;&#xD;&#xA;v*v0*100.0" script_cap="v = amax #(0, (amin #(-A_18, 1.0)));&#xD;&#xA;v0= amax #(0, (amin #((-A_19+1.0), 1.0)));&#xD;&#xA;if v &lt; 0 do v = 0;&#xD;&#xA;if v0 &lt; 0 do v0 = 0;&#xD;&#xA;v*v0*100.0+cap">
+      <Variable Name="A_18" Target="$ctrlMouthDimpleFrown.pos.controller.Y_Position.controller.Limited_Controller__Bezier_Float.controller" />
+     
+      <Variable Name="A_19" Target="$ctrlMouthDimpleFrown.pos.controller.X_Position.controller.Limited_Controller__Bezier_Float.controller" />
+    </Pose>
+    <Pose ID="27" Name="mouthFrown_L" script="v = amax #(0, (amin #(-A_11, 1.0)));&#xD;&#xA;v0= amax #(0, (amin #((A_112+1.0), 1.0)));&#xD;&#xA;if v &lt; 0 do v = 0;&#xD;&#xA;if v0 &lt; 0 do v0 = 0;&#xD;&#xA;v*v0*100.0" script_cap="v = amax #(0, (amin #(-A_11, 1.0)));&#xD;&#xA;v0= amax #(0, (amin #((A_112+1.0), 1.0)));&#xD;&#xA;if v &lt; 0 do v = 0;&#xD;&#xA;if v0 &lt; 0 do v0 = 0;&#xD;&#xA;v*v0*100.0+cap">
+      <Variable Name="A_11" Target="$ctrlMouthDimpleFrown.pos.controller.Y_Position.controller.Limited_Controller__Bezier_Float.controller" />
+     
+      <Variable Name="A_112" Target="$ctrlMouthDimpleFrown.pos.controller.X_Position.controller.Limited_Controller__Bezier_Float.controller" />
+    </Pose>
+    <Pose ID="28" Name="mouthDimple_L" script="v = amax #(0, (amin #(A_11, 1.0)));&#xD;&#xA;v0= amax #(0, (amin #((A_112+1.0), 1.0)));&#xD;&#xA;if v &lt; 0 do v = 0;&#xD;&#xA;if v0 &lt; 0 do v0 = 0;&#xD;&#xA;v*v0*100.0" script_cap="v = amax #(0, (amin #(A_11, 1.0)));&#xD;&#xA;v0= amax #(0, (amin #((A_112+1.0), 1.0)));&#xD;&#xA;if v &lt; 0 do v = 0;&#xD;&#xA;if v0 &lt; 0 do v0 = 0;&#xD;&#xA;v*v0*100.0+cap">
+      <Variable Name="A_11" Target="$ctrlMouthDimpleFrown.pos.controller.Y_Position.controller.Limited_Controller__Bezier_Float.controller" />
+      
+      <Variable Name="A_112" Target="$ctrlMouthDimpleFrown.pos.controller.X_Position.controller.Limited_Controller__Bezier_Float.controller" />
+    </Pose>
+    <Pose ID="29" Name="mouthDimple_R" script="v = amax #(0, (amin #(A_18, 1.0)));&#xD;&#xA;v0= amax #(0, (amin #((-A_182+1.0), 1.0)));&#xD;&#xA;if v &lt; 0 do v = 0;&#xD;&#xA;if v0 &lt; 0 do v0 = 0;&#xD;&#xA;v*v0*100.0" script_cap="v = amax #(0, (amin #(A_18, 1.0)));&#xD;&#xA;v0= amax #(0, (amin #((-A_182+1.0), 1.0)));&#xD;&#xA;if v &lt; 0 do v = 0;&#xD;&#xA;if v0 &lt; 0 do v0 = 0;&#xD;&#xA;v*v0*100.0+cap">
+      <Variable Name="A_18" Target="$ctrlMouthDimpleFrown.pos.controller.Y_Position.controller.Limited_Controller__Bezier_Float.controller" />
+     
+      <Variable Name="A_182" Target="$ctrlMouthDimpleFrown.pos.controller.X_Position.controller.Limited_Controller__Bezier_Float.controller" />
+    </Pose>
+    <Pose ID="30" Name="mouthStretch_L" script="v = amax #(0, (amin #(-A_11, 1.0)));&#xD;&#xA;v0= amax #(0, (amin #((A_12+1.0), 1.0)));&#xD;&#xA;if v &lt; 0 do v = 0;&#xD;&#xA;if v0 &lt; 0 do v0 = 0;&#xD;&#xA;v*v0*100.0" script_cap="v = amax #(0, (amin #(-A_11, 1.0)));&#xD;&#xA;v0= amax #(0, (amin #((A_12+1.0), 1.0)));&#xD;&#xA;if v &lt; 0 do v = 0;&#xD;&#xA;if v0 &lt; 0 do v0 = 0;&#xD;&#xA;v*v0*100.0+cap">
+      <Variable Name="A_11" Target="$ctrlMouthSmilStretch.pos.controller.Y_Position.controller.Limited_Controller__Bezier_Float.controller" />
+     
+      <Variable Name="A_12" Target="$ctrlMouthSmilStretch.pos.controller.X_Position.controller.Limited_Controller__Bezier_Float.controller" />
+    </Pose>
+    <Pose ID="31" Name="mouthStretch_R" script="v = amax #(0, (amin #(-A_18, 1.0)));&#xD;&#xA;v0= amax #(0, (amin #((-A_19+1.0), 1.0)));&#xD;&#xA;if v &lt; 0 do v = 0;&#xD;&#xA;if v0 &lt; 0 do v0 = 0;&#xD;&#xA;v*v0*100.0" script_cap="v = amax #(0, (amin #(-A_18, 1.0)));&#xD;&#xA;v0= amax #(0, (amin #((-A_19+1.0), 1.0)));&#xD;&#xA;if v &lt; 0 do v = 0;&#xD;&#xA;if v0 &lt; 0 do v0 = 0;&#xD;&#xA;v*v0*100.0+cap">
+      <Variable Name="A_18" Target="$ctrlMouthSmilStretch.pos.controller.X_Position.controller.Limited_Controller__Bezier_Float.controller" />
+      
+      <Variable Name="A_19" Target="$ctrlMouthSmilStretch.pos.controller.Y_Position.controller.Limited_Controller__Bezier_Float.controller" />
+    </Pose>
+    <Pose ID="32" Name="mouthRollLower" script="A_14*100.0" script_cap="A_14*100.0+cap">
+      <Variable Name="A_14" Target="$ctrlMouthRollLower.pos.controller.Y_Position.controller.Limited_Controller__Bezier_Float.controller" />
+     
+    </Pose>
+    <Pose ID="33" Name="mouthRollUpper" script="A_13*100.0" script_cap="A_13*100.0+cap">
+      <Variable Name="A_13" Target="$ctrlMouthRollUpper.pos.controller.Y_Position.controller.Limited_Controller__Bezier_Float.controller" />
+      
+    </Pose>
+    <Pose ID="34" Name="mouthShrugLower" script="A_14*100.0" script_cap="A_14*100.0+cap">
+      <Variable Name="A_14" Target="$ctrlMouthShrugDown.pos.controller.Y_Position.controller.Limited_Controller__Bezier_Float.controller" />
+      
+    </Pose>
+    <Pose ID="35" Name="mouthShrugUpper" script="A_13*100.0" script_cap="A_13*100.0+cap">
+      <Variable Name="A_13" Target="$ctrlMouthShrugUp.pos.controller.Y_Position.controller.Limited_Controller__Bezier_Float.controller" />
+      
+    </Pose>
+    <Pose ID="36" Name="mouthPress_L" script="abs(A_31)*100.0" script_cap="abs(A_31)*100.0">
+      <Variable Name="A_31" Target="$ctrlMouth_MSh.baseObject.Custom_Attributes.mouthPressLeft.controller" />
+    </Pose>
+    <Pose ID="37" Name="mouthPress_R" script="abs(A_32)*100.0" script_cap="abs(A_32)*100.0+cap">
+      <Variable Name="A_32" Target="$ctrlMouth_MSh.baseObject.Custom_Attributes.mouthPressRight.controller" />
+      
+    </Pose>
+    <Pose ID="38" Name="mouthLowerDown_L" script="v=A_16*100.0;v" script_cap="v=A_16*100.0;v+cap">
+      <Variable Name="A_16" Target="$ctrlMouthLowerDownLeft.pos.controller.Y_Position.controller.Limited_Controller__Bezier_Float.controller" />
+      
+    </Pose>
+    <Pose ID="39" Name="mouthLowerDown_R" script="v = A_17*100.0;v" script_cap="v = A_17*100.0;v+cap">
+      <Variable Name="A_17" Target="$ctrlMouthLowerDownRight.pos.controller.Y_Position.controller.Limited_Controller__Bezier_Float.controller" />
+      
+    </Pose>
+    <Pose ID="40" Name="mouthUpperUp_L" script="v = if A_15 &gt; 0 then (A_15*100.0)else(0)&#xD;&#xA;v" script_cap="v = if A_15 &gt; 0 then (A_15*100.0)else(0)&#xD;&#xA;v + cap">
+      <Variable Name="A_15" Target="$ctrlMouthUpperUpLeft.pos.controller.Y_Position.controller.Limited_Controller__Bezier_Float.controller" />
+     
+    </Pose>
+    <Pose ID="41" Name="mouthUpperUp_R" script="v = if A_12 &gt; 0 then (A_12*100.0)else(0)&#xD;&#xA;v" script_cap="v = if A_12 &gt; 0 then (A_12*100.0)else(0)&#xD;&#xA;v+cap">
+      <Variable Name="A_12" Target="$ctrlMouthUpperUpRight.pos.controller.Y_Position.controller.Limited_Controller__Bezier_Float.controller" />
+     
+    </Pose>
+    <Pose ID="42" Name="browDown_L" script="v = amax #(0, (amin #(-A_7, 1.0)));&#xD;&#xA;if v &lt; 0 do v = 0 ;&#xD;&#xA;v*100.0" script_cap="v = amax #(0, (amin #(-A_7, 1.0)));&#xD;&#xA;if v &lt; 0 do v = 0 ;&#xD;&#xA;v*100.0+cap">
+      <Variable Name="A_7" Target="$ctrlBrow_UpDown.pos.controller.Y_Position.controller.Limited_Controller__Bezier_Float.controller" />
+      
+    </Pose>
+    <Pose ID="43" Name="browDown_R" script="v = amax #(0, (amin #(-A_21, 1.0)));&#xD;&#xA;if v &lt; 0 do v = 0 ;&#xD;&#xA;v*100.0" script_cap="v = amax #(0, (amin #(-A_21, 1.0)));&#xD;&#xA;if v &lt; 0 do v = 0 ;&#xD;&#xA;v*100.0+cap">
+      <Variable Name="A_21" Target="$ctrlBrow_UpDown.pos.controller.Y_Position.controller.Limited_Controller__Bezier_Float.controller" />
+     
+    </Pose>
+    <Pose ID="44" Name="browInnerUp" script="v = amax #(0, (amin #(A_6, 1.0)));&#xD;&#xA;if v &lt; 0 do v = 0 ;&#xD;&#xA;v*100.0" script_cap="v = amax #(0, (amin #(A_6, 1.0)));&#xD;&#xA;if v &lt; 0 do v = 0 ;&#xD;&#xA;v*100.0+cap">
+      <Variable Name="A_6" Target="$ctrlBrow_UpDown.pos.controller.Y_Position.controller.Limited_Controller__Bezier_Float.controller" />
+      
+    </Pose>
+    <Pose ID="45" Name="browOuterUp_L" script="0" script_cap="0">
+      <Variable Name="A_9" Target="$ctrlBrow_LSh.pos.controller.Y_Position.controller.Limited_Controller__Bezier_Float.controller" />
+     
+    </Pose>
+    <Pose ID="46" Name="browOuterUp_R" script="0" script_cap="0">
+      <Variable Name="A_23" Target="$ctrlBrow_RSh.pos.controller.Y_Position.controller.Limited_Controller__Bezier_Float.controller" />
+     
+    </Pose>
+    <Pose ID="47" Name="cheekPuff" script="v = A_33*100.0&#xD;&#xA;v" script_cap="v = A_33*100.0&#xD;&#xA;v+cap">
+      <Variable Name="A_33" Target="$ctrlMouth_MSh.baseObject.Custom_Attributes.cheekPuff.controller" />
+      
+    </Pose>
+    <Pose ID="48" Name="cheekSquint_L" script="v = A_5*100.0;v" script_cap="v = A_5*100.0;v+cap">
+      <Variable Name="A_5" Target="$ctrlEye_LSh.cheekSquint.controller" />
+      
+    </Pose>
+    <Pose ID="49" Name="cheekSquint_R" script="v = A_20*100.0;v" script_cap="v = A_20*100.0;v+cap">
+      <Variable Name="A_20" Target="$ctrlEye_RSh.cheekSquint.controller" />
+      
+    </Pose>
+    <Pose ID="50" Name="noseSneer_L" script="v = A_10*100.0&#xD;&#xA;v" script_cap="v = A_10*100.0&#xD;&#xA;v+cap">
+      <Variable Name="A_10" Target="$ctrlNoseSneerLeft.pos.controller.Y_Position.controller.Limited_Controller__Bezier_Float.controller" />
+      
+    </Pose>
+    <Pose ID="51" Name="noseSneer_R" script="v = A_19*100.0&#xD;&#xA;v" script_cap="v = A_19*100.0&#xD;&#xA;v+cap">
+      <Variable Name="A_19" Target="$ctrlNoseSneerRight.pos.controller.Y_Position.controller.Limited_Controller__Bezier_Float.controller" />
+     
+    </Pose>
+    <Pose ID="53" Name="browCenterUp_L" script="v = A_8*100.0" script_cap="v = A_8*100.0+cap">
+      <Variable Name="A_8" Target="$ctrlBrow_LSh.pos.controller.Y_Position.controller.Limited_Controller__Bezier_Float.controller" />
+    </Pose>
+    <Pose ID="54" Name="browCenterUp_R" script="A_22*100.0" script_cap="A_22*100.0+cap">
+      <Variable Name="A_22" Target="$ctrlBrow_RSh.pos.controller.Y_Position.controller.Limited_Controller__Bezier_Float.controller" />
+    </Pose>
+  </UI_arkit_expressions>
+</Root>

@@ -1,0 +1,56 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Root>
+  <iFacialMocap>
+    <Pose ID="1" RigName="eyeBlink_L" CapName="eyeBlink_L" />
+    <Pose ID="2" RigName="eyeLookDown_L" CapName="eyeLookDown_L" />
+    <Pose ID="3" RigName="eyeLookIn_L" CapName="eyeLookIn_L" />
+    <Pose ID="4" RigName="eyeLookOut_L" CapName="eyeLookOut_L" />
+    <Pose ID="5" RigName="eyeLookUp_L" CapName="eyeLookUp_L" />
+    <Pose ID="6" RigName="eyeSquint_L" CapName="eyeSquint_L" />
+    <Pose ID="7" RigName="eyeWide_L" CapName="eyeWide_L" />
+    <Pose ID="8" RigName="eyeBlink_R" CapName="eyeBlink_R" />
+    <Pose ID="9" RigName="eyeLookDown_R" CapName="eyeLookDown_R" />
+    <Pose ID="10" RigName="eyeLookIn_R" CapName="eyeLookIn_R" />
+    <Pose ID="11" RigName="eyeLookOut_R" CapName="eyeLookOut_R" />
+    <Pose ID="12" RigName="eyeLookUp_R" CapName="eyeLookUp_R" />
+    <Pose ID="13" RigName="eyeSquint_R" CapName="eyeSquint_R" />
+    <Pose ID="14" RigName="eyeWide_R" CapName="eyeWide_R" />
+    <Pose ID="15" RigName="jawForward" CapName="jawForward" />
+    <Pose ID="16" RigName="jawLeft" CapName="jawLeft" />
+    <Pose ID="17" RigName="jawRight" CapName="jawRight" />
+    <Pose ID="18" RigName="jawOpen" CapName="jawOpen" />
+    <Pose ID="19" RigName="mouthClose" CapName="mouthClose" />
+    <Pose ID="20" RigName="mouthFunnel" CapName="mouthFunnel" />
+    <Pose ID="21" RigName="mouthPucker" CapName="mouthPucker" />
+    <Pose ID="22" RigName="mouthRight" CapName="mouthRight" />
+    <Pose ID="23" RigName="mouthLeft" CapName="mouthLeft" />
+    <Pose ID="24" RigName="mouthSmile_L" CapName="mouthSmile_L" />
+    <Pose ID="25" RigName="mouthSmile_R" CapName="mouthSmile_R" />
+    <Pose ID="26" RigName="mouthFrown_R" CapName="mouthFrown_R" />
+    <Pose ID="27" RigName="mouthFrown_L" CapName="mouthFrown_L" />
+    <Pose ID="28" RigName="mouthDimple_L" CapName="mouthDimple_L" />
+    <Pose ID="29" RigName="mouthDimple_R" CapName="mouthDimple_R" />
+    <Pose ID="30" RigName="mouthStretch_L" CapName="mouthStretch_L" />
+    <Pose ID="31" RigName="mouthStretch_R" CapName="mouthStretch_R" />
+    <Pose ID="32" RigName="mouthRollLower" CapName="mouthRollLower" />
+    <Pose ID="33" RigName="mouthRollUpper" CapName="mouthRollUpper" />
+    <Pose ID="34" RigName="mouthShrugLower" CapName="mouthShrugLower" />
+    <Pose ID="35" RigName="mouthShrugUpper" CapName="mouthShrugUpper" />
+    <Pose ID="36" RigName="mouthPress_L" CapName="mouthPress_L" />
+    <Pose ID="37" RigName="mouthPress_R" CapName="mouthPress_R" />
+    <Pose ID="38" RigName="mouthLowerDown_L" CapName="mouthLowerDown_L" />
+    <Pose ID="39" RigName="mouthLowerDown_R" CapName="mouthLowerDown_R" />
+    <Pose ID="40" RigName="mouthUpperUp_L" CapName="mouthUpperUp_L" />
+    <Pose ID="41" RigName="mouthUpperUp_R" CapName="mouthUpperUp_R" />
+    <Pose ID="42" RigName="browDown_L" CapName="browDown_L" />
+    <Pose ID="43" RigName="browDown_R" CapName="browDown_R" />
+    <Pose ID="44" RigName="browInnerUp" CapName="browInnerUp" />
+    <Pose ID="45" RigName="browOuterUp_L" CapName="browOuterUp_L" />
+    <Pose ID="46" RigName="browOuterUp_R" CapName="browOuterUp_R" />
+    <Pose ID="47" RigName="cheekPuff" CapName="cheekPuff" />
+    <Pose ID="48" RigName="cheekSquint_L" CapName="cheekSquint_L" />
+    <Pose ID="49" RigName="cheekSquint_R" CapName="cheekSquint_R" />
+    <Pose ID="50" RigName="noseSneer_L" CapName="noseSneer_L" />
+    <Pose ID="51" RigName="noseSneer_R" CapName="noseSneer_R" />
+  </iFacialMocap>
+</Root>

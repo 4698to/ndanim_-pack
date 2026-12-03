@@ -1,0 +1,108 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Root>
+  <eyelash Name = "eyelash">
+    <Bone ID="1" MID="102" />
+    <Bone ID="2" MID="104" />
+    <Bone ID="3" MID="106" />
+    <Bone ID="4" MID="108" />
+    <Bone ID="5" MID="110" />
+
+    <Bone ID="7" MID="101" />
+    <Bone ID="8" MID="103" />
+    <Bone ID="9" MID="105" />
+    <Bone ID="10" MID="107" />
+    <Bone ID="11" MID="109" />
+  </eyelash>>
+  <BoneList>
+    <Bone ID="1" MID="37,58" />
+    <Bone ID="2" MID="58,64" />
+    <Bone ID="3" MID="64,62" />
+    <Bone ID="4" MID="62,50" />
+    <Bone ID="5" MID="50,82" />
+    <Bone ID="6" MID="82,23" />
+    <Bone ID="7" MID="23,27" />
+    <Bone ID="8" MID="27,18" />
+    <Bone ID="9" MID="18,22" />
+    <Bone ID="10" MID="22,96" />
+    <Bone ID="11" MID="96,37" />
+    <Bone ID="12" MID="40,54" />
+    <Bone ID="13" MID="54,52" />
+    <Bone ID="14" MID="33,38" />
+    <Bone ID="15" MID="38,44" />
+    <Bone ID="16" MID="44,46" />
+    <Bone ID="17" MID="46,42" />
+    <Bone ID="18" MID="42,35" />
+    <Bone ID="19" MID="35,31" />
+    <Bone ID="20" MID="31,29" />
+    <Bone ID="21" MID="29,33" />
+    <Bone ID="22" MID="37,59" />
+    <Bone ID="23" MID="59,65" />
+    <Bone ID="24" MID="65,63" />
+    <Bone ID="25" MID="63,51" />
+    <Bone ID="26" MID="51,83" />
+    <Bone ID="27" MID="83,24" />
+    <Bone ID="28" MID="24,28" />
+    <Bone ID="29" MID="28,19" />
+    <Bone ID="30" MID="19,22" />
+    <Bone ID="31" MID="41,55" />
+    <Bone ID="32" MID="55,53" />
+    <Bone ID="33" MID="34,39" />
+    <Bone ID="34" MID="39,45" />
+    <Bone ID="35" MID="45,47" />
+    <Bone ID="36" MID="47,43" />
+    <Bone ID="37" MID="43,36" />
+    <Bone ID="38" MID="36,32" />
+    <Bone ID="39" MID="32,30" />
+    <Bone ID="40" MID="30,34" />
+    <Bone ID="41" MID="82,84" />
+    <Bone ID="42" MID="84,16" />
+    <Bone ID="43" MID="16,88" />
+    <Bone ID="44" MID="88,86" />
+    <Bone ID="45" MID="86,18" />
+    <Bone ID="46" MID="88,13" />
+    <Bone ID="47" MID="83,85" />
+    <Bone ID="48" MID="85,17" />
+    <Bone ID="49" MID="17,89" />
+    <Bone ID="50" MID="89,14" />
+    <Bone ID="51" MID="89,87" />
+    <Bone ID="52" MID="87,19" />
+    <Bone ID="53" MID="22,15" />
+    <Bone ID="54" MID="15,10" />
+    <Bone ID="55" MID="98,93" />
+    <Bone ID="56" MID="93,12" />
+    <Bone ID="57" MID="12,10" />
+    <Bone ID="58" MID="10,11" />
+    <Bone ID="59" MID="11,92" />
+    <Bone ID="60" MID="92,97" />
+    <Bone ID="61" MID="13,94" />
+    <Bone ID="62" MID="94,8" />
+    <Bone ID="63" MID="8,7" />
+    <Bone ID="64" MID="7,9" />
+    <Bone ID="65" MID="9,95" />
+    <Bone ID="66" MID="95,14" />
+    <Bone ID="67" MID="14,91" />
+    <Bone ID="68" MID="91,6" />
+    <Bone ID="69" MID="13,90" />
+    <Bone ID="70" MID="90,5" />
+    <Bone ID="71" MID="2,1" />
+    <Bone ID="72" MID="1,3" />
+    <Bone ID="73" MID="3,4" />
+    <Bone ID="74" MID="25,20" />
+    <Bone ID="75" MID="20,5" />
+    <Bone ID="76" MID="26,21" />
+    <Bone ID="77" MID="21,6" />
+    <Bone ID="78" MID="80" />
+    <Bone ID="78" MID="76,77" />
+    <Bone ID="79" MID="77,78" />
+    <Bone ID="80" MID="78,79" />
+
+    <Bone ID="81" MID="81" />
+    <Bone ID="82" MID="74" />
+    <Bone ID="83" MID="73" />
+    <Bone ID="84" MID="75" />
+    <Bone ID="85" MID="79" />
+    
+
+  </BoneList>
+
+</Root>
